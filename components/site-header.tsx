@@ -58,7 +58,7 @@ export function SiteHeader() {
           {/* Desktop CTA */}
           <div className="hidden md:block">
             <a
-              href="#contact"
+              href="#mailto:shindesahil291@gmail.com"
               className="group inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:-translate-y-0.5 hover:bg-primary/90 hover:shadow-primary/40"
             >
               Get in Touch
